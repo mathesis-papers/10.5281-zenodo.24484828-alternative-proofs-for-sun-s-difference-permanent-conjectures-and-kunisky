@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "sun346934-sign-composite-permanents",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/sun346934-sign-composite-permanents",
-  "site_url": "https://papers.trureturing.org/sun346934-sign-composite-permanents/",
   "doi": "10.5281/zenodo.24484829",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/sun346934-sign-composite-permanents",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/sun346934-sign-composite-permanents/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "sun346934-sign-composite-permanents"
 }
